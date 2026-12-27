@@ -41,6 +41,30 @@ footer{border-top:1px solid var(--line);font-size:14px}
 .portfolio-footer a:hover {
     text-decoration: underline;
 }
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 999;
+    border: none;
+    outline: none;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background-color: #1e40af;
+    transform: translateY(-4px);
+}
 
 .portfolio-footer p {
     margin: 5px 0;
