@@ -23,3 +23,25 @@ footer{border-top:1px solid var(--line);font-size:14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .tile{aspect-ratio:4/3;display:flex;align-items:end;padding:14px;color:#fff;background:#c0644a center/cover}
 .tile:nth-child(even){background-color:#2b2522}
+.portfolio-footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+.portfolio-footer a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.portfolio-footer a:hover {
+    text-decoration: underline;
+}
+
+.portfolio-footer p {
+    margin: 5px 0;
+}
