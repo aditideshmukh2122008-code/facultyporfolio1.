@@ -4,7 +4,7 @@ const ME={
  college:"Greenfield College of Engineering",
  about:"I teach computer science and research how machine learning can support students. My classes connect theory with hands-on projects.",
  email:"ananya.sharma@example.edu", phone:"+91 00000 00000", office:"Room 214, Block B",
- photo:"" // e.g. "teacher.jpg" (same folder) or a data: URI
+ photo:"faculty.jpg" // e.g. "teacher.jpg" (same folder) or a data: URI
 };
 // Each entry: [year or tag, title, details]
 const PAGES={
