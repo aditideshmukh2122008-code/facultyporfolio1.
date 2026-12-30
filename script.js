@@ -749,9 +749,7 @@ function homePage() {
     return `
 
         <section class="home-intro">
-
-            <h1>WELCOME TO MY ACADEMIC PROFILE</h1>
-
+        
             <div class="hero">
 
                 <div class="hero-content">
