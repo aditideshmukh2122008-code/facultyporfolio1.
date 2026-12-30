@@ -9,7 +9,25 @@ const ME={
 // Each entry: [year or tag, title, details]
 const PAGES={
  experience:["Experience",{
-  "Work experience":[["2020–now","Associate Professor","Greenfield College of Engineering"],["2015–20","Assistant Professor","Riverside Institute of Technology"],["2013–15","Software Engineer","Nova Systems"]],
+  "Work experience":[["2020–now","Associate Professor","Greenfield College of Engineering","Teaching undergraduate and postgraduate engineering students.
+
+Developing innovative teaching methodologies.
+
+Guiding students in academic projects and research activities.
+
+Conducting practical sessions, workshops and technical seminars.
+
+Supporting students in technical competitions and hackathons."],["2015–20","Assistant Professor","Riverside Institute of Technology","Delivered lectures on computer science subjects.
+
+Prepared course materials and laboratory assignments.
+
+Guided students in programming and technical projects.
+
+Participated in academic development activities."],["2013–15","Software Engineer","Nova Systems","Worked on software development projects.
+
+Participated in software testing and debugging.
+
+Collaborated with development teams."]],
   "Education":[["2019","PhD, Computer Science","Sample University"],["2013","M.Tech","Sample Institute of Technology"],["2011","B.Tech","Sample Engineering College"]],
   "Skills":[["Code","Python, Java, SQL",""],["Research","Machine learning, data mining",""]]}],
  research:["Research",{
