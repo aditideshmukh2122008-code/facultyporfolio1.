@@ -30,7 +30,7 @@ const PAGES={
   "College and community service":[["Now","Examination committee","Member"],["2024","Digital literacy drive","Volunteer lead"]]}]
 };
 // Gallery: [caption, image link (optional)]
-const GALLERY=[["Annual seminar",""],["Lab session",""],["Award ceremony",""],["Project expo",""],["Industrial visit",""],["Convocation",""]];
+const GALLERY=[["Annual seminar","seminar.jpg.jpeg"],["Lab session","lab.jpg.jpeg"],["Award ceremony","award.jpg.jpeg"],["Project expo",""],["Industrial visit","industrial.jpg.jpeg"],["Convocation","convocation.jpg.jpeg"]];
 // ===== END OF DETAILS =====
 const avatar=`<svg class="photo" viewBox="0 0 400 500" role="img" aria-label="Illustrated portrait of a teacher"><circle cx="200" cy="260" r="180" fill="#c0644a"/><path d="M105 320Q80 70 205 80Q325 75 297 320Z" fill="#241a17"/><path d="M45 500Q60 350 170 330H230Q340 350 355 500Z" fill="#171412"/><path d="M170 270h60v70l-30 35-30-35z" fill="#b97a55"/><ellipse cx="200" cy="205" rx="72" ry="90" fill="#cf9069"/><path d="M124 205Q115 100 210 105Q285 110 278 205Q230 185 215 135Q185 190 124 205Z" fill="#241a17"/><g fill="none" stroke="#171412" stroke-width="5"><rect x="142" y="192" width="48" height="34" rx="14"/><rect x="210" y="192" width="48" height="34" rx="14"/><path d="M190 204h20"/></g><path d="M175 260q25 18 50 0" fill="none" stroke="#7d3528" stroke-width="5"/><circle cx="166" cy="209" r="5"/><circle cx="234" cy="209" r="5"/></svg>`;
 const pic=()=>ME.photo?`<img class="photo" src="${ME.photo}" alt="${ME.name}">`:avatar;
